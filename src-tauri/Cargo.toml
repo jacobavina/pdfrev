@@ -39,7 +39,7 @@ flate2 = "1.0"
 
 # OCR nativo de Windows (ADR-0102): la misma versión que ya trae tauri, sin descargar nada nuevo
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
   "Foundation",
   "Foundation_Collections",
   "Globalization",
